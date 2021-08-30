@@ -36,7 +36,7 @@ Added few basic info in README file.
 
 **7.Create a branch for your repo and make a pull request**
 
-Created a branch called ICP1_Branch and committed codes changes in the index.html file. The below screenshot is the PR, and there are no conflicts.
+Created a branch called ICP1_Branch and committed codes changes related to index.html file. The below screenshot is the PR, and there are no merge conflicts.
 ![PullRequest](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP1/Documentation/PullRequest.png)
 
 **8.Create an issue and describe your pull request**
