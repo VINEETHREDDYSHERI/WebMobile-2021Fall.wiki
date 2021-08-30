@@ -21,6 +21,8 @@ And also created the Source and Documentation Folder.
 
 Added the screenshot to the documentation folder. And committed and pushed the code changes to the GitHub.
 
+![ScreenshotInDocumentationFolder](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP1/Documentation/ScreenshotInDocumentationFolder.png)
+
 **4.Create an HTML document named "index.html" and place it in the source folder**
 
 ![indexFile](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP1/Documentation/indexFile.png)
