@@ -15,6 +15,8 @@ The below screenshots shows that the WebStorm is installed in the machine.
 **Cloning the Repo in local**
 ![gitClone](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP1/Documentation/gitClone.png)
 
+And also created the Source and Documentation Folder. 
+
 **3.Take screenshots of a repository creation and put them in the documentation folder in the local repository, and sync it to the remote repository**
 
 Added the screenshot to the documentation folder. And committed and pushed the code changes to the GitHub.
