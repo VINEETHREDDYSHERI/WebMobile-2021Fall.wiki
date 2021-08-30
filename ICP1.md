@@ -49,7 +49,7 @@ Created a branch called ICP1_Branch and committed codes changes related to index
 
 **10.Fork any existing repository (Ex: https://github.com/angular/angular)**
 
-Forked the react.org repository
+Forked the reactjs.org repository
 ![Fork-ReactJS](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP1/Documentation/Fork-ReactJS.png)
 
 **Video link: **
