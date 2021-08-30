@@ -18,5 +18,7 @@ Welcome to In-class Programming Assignment-1
 
 **8.Create an issue and describe your pull request**
 
-**9.Sync both local repositories with the source and documentation folders with the remote repository10.Fork any existing repository (Ex: https://github.com/angular/angular)**
+**9.Sync both local repositories with the source and documentation folders with the remote repository**
+
+**10.Fork any existing repository (Ex: https://github.com/angular/angular)**
 
