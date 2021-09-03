@@ -1,6 +1,5 @@
 **Welcome to Web and Mobile Programming**
 
-`<a href="#test" />`
 
 Web and Mobile ICP Repository
 
@@ -11,17 +10,3 @@ StudentId: 16311665
 Please find the below ICP Wiki page for Web and Mobile Development.
 
 ICP1 - https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/wiki/ICP1
-
-
-
-
-
-
-
-
-
-
-
-Description
-
-`<div id="test"></div>`
