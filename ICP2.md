@@ -102,7 +102,7 @@ Output
 
 **Conclusion:**
 
-In these ICP2, I learned about the various HTML tags (block and inline elements). And styling the page using CSS and property that will help in changing the backgroundColor, alignment, margin, color, transform etc.
+In these ICP2, I learned about the various HTML tags (block and inline elements). And styling the page using CSS and their property that will help in changing the backgroundColor, alignment, margin, color, transform etc.
 
 The challenge I faced is while trying to align the Question3 cube-shaped grid vertically center. It got resolved by using the vh value instead of % or pixel value. Every page will be divided into 100vw width and 100vh height irrespective of screen Size.
 
