@@ -25,10 +25,17 @@
 
 •any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
+Created index.html file. Made use of headings(h1,h4), paragraphs(p), unordered(ul) and ordered(ol) list tags. The below screenshot also contains 10 block level elements (article, header, section, hr, ol, ul, li, p, h1, h4) and 5 inline elements (b, i, br, abbr, strong).
 
 ![HTMLTaskCode1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/HTMLTask/Code1.png)
 
+
+The below screenshots contains div and snap elements. And also video and image tags. The image when clicked, will redirect the image location in new page.
+
 ![HTMLTaskCode2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/HTMLTask/Code2.png)
+
+
+Output
 
 ![HTMLTaskOutput1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/HTMLTask/Output1.png)
 
@@ -45,13 +52,24 @@
 **2.As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.**
 
 
+Downloaded the Inclass code. Added the Notification and Profile Icon at top right end of the screen.
+
 ![Question2Code1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Code1.png)
+
+
+Added the images of the recently opened tabs and on click of the tabs will route to that particular page. 
 
 ![Question2Code2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Code2.png)
 
 ![Question2Code3](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Code3.png)
 
+
+CSS changes as per the recently Opened tabs.
+
 ![Question2Code4](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Code4.png)
+
+
+Output
 
 ![Question2Output1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Output1.png)
 
@@ -64,11 +82,20 @@
 •No mandatory of colors (you can choose colors you like)
 
 
+Made use of both div and snap tags to create the cube-shaped color grid. The below screenshots contains HTML changes.
+
+
 ![Question3Code1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Code1.png)
+
+
+The below two screenshots contains CSS changes.
 
 ![Question3Code2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Code2.png)
 
 ![Question3Code3](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Code3.png)
+
+
+Output
 
 ![Question3Output1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Output1.png)
 
