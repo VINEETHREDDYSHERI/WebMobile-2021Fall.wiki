@@ -55,7 +55,7 @@
 
 ![Question2Output1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Output1.png)
 
-**3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements**
+**3.As shown in the Image II, create a 'cube-shaped color grid' using HTML div, span elements and CSS elements**
 
 **•Each color grid should be 70 × 70**
 
