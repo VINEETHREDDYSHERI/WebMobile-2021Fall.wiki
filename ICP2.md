@@ -100,6 +100,9 @@ Output
 
 ![Question3Output1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Output1.png)
 
+
+**Video Link:** [ICP2 VideoLink](https://youtu.be/uKmkB0Gs-Sk)
+
 **Conclusion:**
 
 In these ICP2, I learned about the various HTML tags (block and inline elements). And styling the page using CSS and their property that will help in changing the backgroundColor, alignment, margin, color, transform etc.
