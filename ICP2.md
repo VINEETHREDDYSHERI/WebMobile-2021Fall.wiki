@@ -83,7 +83,7 @@ Output
 •No mandatory of colors (you can choose colors you like)
 
 
-Made use of both div and snap tags to create the cube-shaped color grid. The below screenshots contains HTML changes.
+Made use of div, snap and CSS elements to create the cube-shaped color grid. The below screenshots contains HTML changes.
 
 
 ![Question3Code1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Code1.png)
