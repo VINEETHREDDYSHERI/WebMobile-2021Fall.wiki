@@ -7,23 +7,23 @@
 **HTML Task**
 **1.Create an HTML document named "index.html".**
 
-**2.The page should contain **
+**2.The page should contain**
 
-**•paragraphs**
+•paragraphs
 
-**•Headings**
+•Headings
 
-**•unordered list**
+•unordered list
 
-**•ordered list**
+•ordered list
 
-**•at least two div & span elements**
+•at least two div & span elements
 
-**•at least four block and inline elements**
+•at least four block and inline elements
 
-**•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab**
+•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
 
-**•any relevant video/YouTube video. The video should have controls like play, pause, etc.**
+•any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 
 ![HTMLTaskCode1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/HTMLTask/Code1.png)
@@ -57,11 +57,11 @@
 
 **3.As shown in the Image II, create a 'cube-shaped color grid' using HTML div, span elements and CSS elements**
 
-**•Each color grid should be 70 × 70**
+•Each color grid should be 70 × 70
 
-**•The cube should be center-aligned**
+•The cube should be center-aligned
 
-**•No mandatory of colors (you can choose colors you like)**
+•No mandatory of colors (you can choose colors you like)
 
 
 ![Question3Code1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question3/Code1.png)
