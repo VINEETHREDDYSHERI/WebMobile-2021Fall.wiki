@@ -25,12 +25,13 @@
 
 •any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
+
 Created index.html file. Made use of headings(h1,h4), paragraphs(p), unordered(ul) and ordered(ol) list tags. The below screenshot also contains 10 block level elements (article, header, section, hr, ol, ul, li, p, h1, h4) and 5 inline elements (b, i, br, abbr, strong).
 
 ![HTMLTaskCode1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/HTMLTask/Code1.png)
 
 
-The below screenshots contains div and snap elements. And also video and image tags. The image when clicked, will redirect the image location in new page.
+The below screenshots contains div and snap elements. And also video and image tags. The image when clicked, will redirect to the image location in new tab.
 
 ![HTMLTaskCode2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/HTMLTask/Code2.png)
 
