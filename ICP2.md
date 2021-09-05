@@ -58,7 +58,7 @@ Downloaded the Inclass code. Added the Notification and Profile Icon at top righ
 ![Question2Code1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Code1.png)
 
 
-Added the images of the recently opened tabs and on click of the tabs will route to that particular page. 
+Added the images of the recently opened tabs and on click of the image will route to that particular page. 
 
 ![Question2Code2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP2/Documentation/CSSTask/Question2/Code2.png)
 
