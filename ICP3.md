@@ -25,7 +25,7 @@ Computer won the game. So score of computer is incremented by 1.
 
 ![task1-8](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-8.png)
 
-It is tie since Bothe user and computer selected same option.
+It is tie since Both user and computer selected same option.
 
 ![task1-9](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-9.png)
 
