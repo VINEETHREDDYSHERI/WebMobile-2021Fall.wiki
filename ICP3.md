@@ -10,7 +10,6 @@ The below screenshot provides the user to select one of the three options( Rock,
 
 Task1.html file
 ![task1-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-1.png)
-
 ![task1-2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-2.png)
 
 Task1.css file
@@ -18,18 +17,15 @@ Task1.css file
 
 Task1.js file
 ![task1-4](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-4.png)
-
 ![task1-5](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-5.png)
-
 ![task1-6](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-6.png)
-
 ![task1-7](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-7.png)
 
 Computer won the game. So score of computer is incremented by 1.
 
 ![task1-8](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-8.png)
 
-User won the game. So score of User is incremented by 1.
+It is tie since Bothe user and computer selected same option.
 
 ![task1-9](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task1/task1-9.png)
 
@@ -41,12 +37,10 @@ Computer won the game. So score of User is incremented by 1.
 
 Task2.html file
 ![task2-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task2/task2-1.png)
-
 ![task2-2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task2/task2-2.png)
 
 Task2.css file
 ![task2-3](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task2/task2-3.png)
-
 ![task2-4](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task2/task2-4.png)
 
 Three project details shown in one row since the screen size is big.
