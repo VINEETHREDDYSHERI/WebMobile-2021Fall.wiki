@@ -35,6 +35,8 @@ Computer won the game. So score of User is incremented by 1.
 
 2. **RWD Task**
 
+The bootstrap grid system helps to develop the Responsive Web Design. 
+
 Task2.html file
 ![task2-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task2/task2-1.png)
 ![task2-2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP3/Documentation/Task2/task2-2.png)
