@@ -65,7 +65,7 @@ User Info
 No such User
 ![Task2-7](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/GitHubUserFinder/Task2-7.png)
 
-**VideoLink: ** https://youtu.be/RW9cp4IdquE
+**VideoLink:** https://youtu.be/RW9cp4IdquE
 
 **Conclusion:**
 
