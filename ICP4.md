@@ -6,16 +6,21 @@
 
 **1. Hover Image:**
 
-HTML file
+In the HTML file, images contains the onmouseout and onmouseover events which will call unDo and upDate method respectively.
+upDate method will extract the image source url and it's alternative text when we hover on any of the image. The Div elements backgroundImage is changed to the extracted image source URL which is achieved by modifying the **style.backgroundImage** property of the Div. The text is added to Div element using the **innerText** property of the Div element.
+unDo method will clear the backgroundImage and also the text of the Div element using  **style.backgroundImage** and **innerText** properties, when the mouse is no longer present on any one of the image.
+
+HTML File
 ![Task1-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/Hover/Task1-1.png)
 
-Javascript file
+Javascript File
 ![Task1-2](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/Hover/Task1-2.png)
 
-CSS file
+CSS File
 ![Task1-3](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/Hover/Task1-3.png)
 
 **Output**
+
 Initial Screen
 ![Task1-4](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/Hover/Task1-4.png)
 
@@ -31,6 +36,9 @@ When hovered on Third Image
 
 **2. GitHub User Finder:**
 
+When the Username is entered in the TextField a GET api call takes place to get the User's Info. **getGithubInfo** method contains Get API call Code, the api is made using the XMLHttpRequest. If the API call is successful (i.e when the status code is 200), will call **showUser** method will modifying the HTML content by adding the User profile photo, Username, Name, Github Id, Github Link, Public Repos count, followers and No.of Following count. If the API call is not successful (i.e when the status code is 404) then it indicates that entered Username is not present, so will call noSuchUser function which will display message "Sorry, The user username does not exist".
+
+
 HTML File
 ![Task2-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/GitHubUserFinder/Task2-1.png)
 
@@ -43,6 +51,7 @@ The below screenshot contains CSS changes which was related to display User Info
 ![Task2-4](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/GitHubUserFinder/Task2-4.png)
 
 **Output**
+
 Initial Screen
 ![Task2-5](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP4/Documentation/GitHubUserFinder/Task2-5.png)
 
