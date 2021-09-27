@@ -8,6 +8,8 @@
 
 Source Code: https://github.com/UMKC-APL-WebMobileProgramming/ICP5-VINEETHREDDYSHERI/tree/main/Source/TodoList
 
+Developed the Todo List UI as per the given mockup design. An input TextField to provide the Todo taskName and on click of button the task will be added with status as pending. The tasks can be deleted and also can be moved from completed to pending or pending to completed status.
+
 HTML File
 ![Task1-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP5/Documentation/TodoList/Task1-1.png)
 
@@ -38,6 +40,8 @@ Deleted one of the task
 
 Source Code: https://github.com/UMKC-APL-WebMobileProgramming/ICP5-VINEETHREDDYSHERI/tree/main/Source/CountdownTimer
 
+Developed the Countdown Timer UI as per the given mockup design. An input TextField and dataTimeField to provide the eventName and dateTime respectively and on click of button the event will be added. The countdown Timer for each event is displaying on the UI.
+
 HTML File
 ![Task2-1](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP5/Documentation/CountdownTimer/Task2-1.png)
 
@@ -62,7 +66,7 @@ CSS File
 Added Event
 ![Task2-9](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP5/Documentation/CountdownTimer/Task2-9.png)
 
-Added Event
+Added second Event
 ![Task2-10](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP5/Documentation/CountdownTimer/Task2-10.png)
 
 **VideoLink:** 
