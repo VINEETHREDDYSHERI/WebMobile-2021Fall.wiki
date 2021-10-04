@@ -51,7 +51,7 @@ On click of the Map image, will route to the Google Map's and will provides the 
 ![ICP6-10](https://github.com/VINEETHREDDYSHERI/WebMobile-2021Fall/blob/main/Fall2021-Web/Web_ICP6/Documentation/ICP6-10.png)
 
 
-**VideoLink:** 
+**VideoLink:** https://youtu.be/Jy4YoWvHiHc
 
 **Conclusion:**
 
